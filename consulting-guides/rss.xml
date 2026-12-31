@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>BenRoyal — Google Cloud Security Audits &amp; AI Automation Articles</title>
+    <link>https://benroyalai.com</link>
+    <description>Practical B2B guides on Google Cloud Security Audits, Make.com, Gemini AI, Webhooks &amp; Social Automation.</description>
+    <item>
+      <title>How Social Networking Automation &amp; Webhooks Save Small Businesses 15+ Hours a Week</title>
+      <link>https://benroyalai.com/consulting-guides/social-media-automation-webhooks-make-gemini-ai.html</link>
+      <guid>https://benroyalai.com/consulting-guides/social-media-automation-webhooks-make-gemini-ai.html</guid>
+      <description>Learn in layman&#x27;s terms how webhooks, Make.com, and Google Gemini AI automatically publish your videos and posts across social networks while you focus on customers.</description>
+      <category>Social &amp; Webhooks</category>
+    </item>
+    <item>
+      <title>Why Small Businesses Choose a $750 Read-Only Google Cloud Security Audit Over $60,000/yr Enterprise Tools</title>
+      <link>https://benroyalai.com/consulting-guides/read-only-google-cloud-security-audit-small-business.html</link>
+      <guid>https://benroyalai.com/consulting-guides/read-only-google-cloud-security-audit-small-business.html</guid>
+      <description>Enterprise cloud security tools cost $15,000 to $60,000+/year. Learn how a safe, strictly read-only $750 GCP Cybersecurity Inspector protects startups and SMBs in 72 hours.</description>
+      <category>GCP Security</category>
+    </item>
+    <item>
+      <title>How BenRoyal Helps Small Businesses Worldwide Lock Down Google Cloud &amp; Automate Daily Operations</title>
+      <link>https://benroyalai.com/consulting-guides/how-benroyal-helps-secure-gcp-and-automate-workflows.html</link>
+      <guid>https://benroyalai.com/consulting-guides/how-benroyal-helps-secure-gcp-and-automate-workflows.html</guid>
+      <description>Meet BenRoyal — Google AI &amp; Google Cloud certified consultant delivering fixed-fee read-only GCP security audits and Make.com + Gemini AI workflow automations worldwide.</description>
+      <category>AI &amp; Make.com</category>
+    </item>
+    <item>
+      <title>How Automating Your Business With Make.com, Gemini AI &amp; Google Calendar Eliminates Busywork</title>
+      <link>https://benroyalai.com/consulting-guides/automating-your-business-with-make-and-gemini-ai.html</link>
+      <guid>https://benroyalai.com/consulting-guides/automating-your-business-with-make-and-gemini-ai.html</guid>
+      <description>See the 5 repetitive daily tasks small businesses automate first with Make.com, Google Gemini AI, Gmail, Google Sheets, and Google Calendar.</description>
+      <category>AI &amp; Make.com</category>
+    </item>
+  </channel>
+</rss>
